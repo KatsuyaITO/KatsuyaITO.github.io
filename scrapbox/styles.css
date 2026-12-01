@@ -594,3 +594,9 @@ blockquote p { margin: 0; font-size: 16px; font-weight: 650; line-height: 1.8; }
 .article-section > ul li { margin-bottom: 8px; }
 .metaphor-line .slide-jump { color: var(--blue); text-decoration: none; }
 .metaphor-line .slide-jump:hover { text-decoration: underline; }
+
+/* 記事内の写真・スキャン画像 */
+.photo { margin: 28px 0 0; }
+.photo img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+.photo--narrow img { max-width: 460px; margin: 0 auto; }
+.photo figcaption { margin-top: 10px; color: var(--muted); font-size: 11px; line-height: 1.75; }
